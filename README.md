@@ -1,6 +1,6 @@
 # Rocco Agustín Macías Cadaviz
 
-**Desarrollador de software e IA · Automatización · Claude Code**
+**Desarrollador de software e IA · Automatización · Claude Code**  
 Estudiante de 2.º año de Ingeniería en Sistemas (UTN FRRe) · Resistencia, Chaco, Argentina · Disponible para trabajo remoto
 
 Construyo software a medida para negocios reales trabajando con IA (Claude Code) como herramienta principal de desarrollo:
